@@ -1,0 +1,15 @@
+# secrets
+.env
+# local state (contains your message ids)
+state.db
+state.db-*
+test.db*
+*.db
+*.db-wal
+*.db-shm
+logs/
+STOP
+# python
+.venv/
+__pycache__/
+*.pyc

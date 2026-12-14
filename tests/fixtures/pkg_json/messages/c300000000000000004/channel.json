@@ -1,0 +1,9 @@
+{
+ "id": "300000000000000004",
+ "type": "GUILD_TEXT",
+ "name": "general",
+ "guild": {
+  "id": "400000000000000001",
+  "name": "BRACU CSE"
+ }
+}

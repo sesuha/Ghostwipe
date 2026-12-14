@@ -1,0 +1,2 @@
+requests>=2.31
+windows-curses; sys_platform == "win32"  # optional, for selection.py pick

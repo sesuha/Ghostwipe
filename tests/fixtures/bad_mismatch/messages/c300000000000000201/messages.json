@@ -1,0 +1,14 @@
+[
+ {
+  "ID": 661720242585600000,
+  "Timestamp": "2020-01-01 00:00:00",
+  "Contents": "message 0",
+  "Attachments": ""
+ },
+ {
+  "ID": 661825939046400001,
+  "Timestamp": "2020-01-01 07:00:00",
+  "Contents": "message 1",
+  "Attachments": ""
+ }
+]
