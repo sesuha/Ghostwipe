@@ -57,3 +57,7 @@ python -m unittest discover -s tests -t .
 ## Disclaimer
 
 Ghostwipe uses your user token, and automating a user account goes against Discord's Terms of Service. Use it at your own risk and only on your own account. Deleted messages can't be recovered. Never share your `.env` or your token.
+
+## License
+
+[MIT](LICENSE)
