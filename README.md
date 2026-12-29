@@ -1,4 +1,4 @@
-# 👻 Ghostwipe
+# ghostwipe
 
 Erase your own Discord messages, only in the conversations you choose.
 
